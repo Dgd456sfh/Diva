@@ -1883,3 +1883,50 @@ h2 em {
     text-align: center;
   }
 }
+/* SAY HELLO BUTTON */
+
+.say-hello {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  margin-top: 28px;
+  position: relative;
+  z-index: 5;
+
+  padding: 13px 27px;
+  border-radius: 50px;
+
+  background: #f3e9ed;
+  color: #282323;
+
+  border: 1px solid rgba(190, 155, 170, 0.45);
+
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+
+  text-decoration: none;
+
+  box-shadow: 0 5px 20px rgba(180, 145, 160, 0.12);
+
+  transition: all 0.35s ease;
+}
+
+.say-hello span {
+  display: inline-block;
+  transition: transform 0.35s ease;
+}
+
+.say-hello:hover {
+  background: #e9d6df;
+  color: #171313;
+  transform: translateY(-5px);
+  box-shadow: 0 10px 28px rgba(180, 145, 160, 0.25);
+}
+
+.say-hello:hover span {
+  transform: translate(4px, -4px);
+}

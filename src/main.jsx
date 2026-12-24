@@ -785,11 +785,10 @@ function App() {
 
           <Reveal delay={0.3}>
             <a
-              className="contact-btn"
-              href="mailto:your-email@example.com"
-            >
-              SAY HELLO <ArrowUpRight />
-            </a>
+            href="mailto:khushimanikpuri915@gmail.com?subject=Hello%20Khushi!&body=Hi%20Khushi,%0A%0AI%20visited%20your%20portfolio%20and%20would%20love%20to%20connect!"
+            className="say-hello">
+              Say Hello <span>↗</span>
+              </a>
           </Reveal>
 
           <div className="contact-foot">
