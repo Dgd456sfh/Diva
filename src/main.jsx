@@ -9,7 +9,7 @@ const blogs = [
   {
     n: '01',
     title: 'Little things, big feelings',
-    tag: 'PERSONAL BLOG',
+    tag: 'MY FIRST PERSONAL BLOG IN CANVA',
     desc: 'A corner for thoughts, tiny discoveries and stories worth keeping.',
     img: '/images/blog-1.jpg',
     link: 'https://www.canva.com/design/DAGoSv77nJ0/omaEkFtBRutCjj8kHmgy-w/view'
@@ -26,17 +26,17 @@ const blogs = [
 
 const characters = [
   {
-    name: 'The Daydreamer',
+    name: 'Sia',
     desc: 'Soft heart. Loud imagination.',
     img: '/images/character-1.png'
   },
   {
-    name: 'The Main Character',
+    name: 'Sia 2.0',
     desc: 'A little chaotic, always iconic.',
     img: '/images/character-2.png'
   },
   {
-    name: 'The Sunshine',
+    name: 'Pirate Alex',
     desc: 'Bringing a little light everywhere.',
     img: '/images/character-3.jpg'
   }
