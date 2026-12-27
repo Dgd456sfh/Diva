@@ -1,4 +1,3 @@
-
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowDown, ArrowUpRight, Menu } from 'lucide-react';
@@ -393,6 +392,86 @@ function PieceByPiece() {
 }
 
 
+/* =====================================
+   MY PROJECTS — CLOUD CANDY
+===================================== */
+
+const GAME_URL = '/games/cloud-candy.html';
+
+function MyProjects() {
+  const [open, setOpen] = React.useState(false);
+
+  return (
+    <section className="projects section" id="projects">
+      <Reveal>
+        <div className="section-kicker">02 / MY PROJECTS</div>
+      </Reveal>
+
+      <div className="section-head">
+        <Reveal>
+          <h2>Play what I <em>made.</em></h2>
+        </Reveal>
+
+        <Reveal direction="right">
+          <span className="side-note">
+            My 3D character,
+            <br />
+            now inside a game.
+          </span>
+        </Reveal>
+      </div>
+
+      <Reveal>
+        <article className="project-card">
+          <div className="project-stage">
+            {open ? (
+              <iframe src={GAME_URL} title="Cloud Candy game" />
+            ) : (
+              <button
+                className="project-cover"
+                onClick={() => setOpen(true)}
+                aria-label="Play Cloud Candy"
+              >
+                <picture>
+                  <source
+                    media="(max-width: 600px)"
+                    srcSet="/images/cloud-candy-cover-mobile.jpg"
+                  />
+                  <img src="/images/cloud-candy-cover.jpg" alt="Cloud Candy gameplay" />
+                </picture>
+                <span>▶ PLAY GAME</span>
+              </button>
+            )}
+          </div>
+
+          <div className="project-info">
+            <div>
+              <span className="project-tag">
+                3D GAME · MESHY AI CHARACTER · THREE.JS · AI-ASSISTED BUILD
+              </span>
+              <h3>Cloud Candy</h3>
+              <p>
+                A two-level 3D candy match game in a pastel sky. Clear a level
+                and my character smiles and jumps.
+              </p>
+            </div>
+
+            <div className="project-actions">
+              {open && (
+                <button onClick={() => setOpen(false)}>CLOSE GAME</button>
+              )}
+              <a href={GAME_URL} target="_blank" rel="noopener noreferrer">
+                FULL SCREEN <ArrowUpRight size={15} />
+              </a>
+            </div>
+          </div>
+        </article>
+      </Reveal>
+    </section>
+  );
+}
+
+
 function App() {
   return (
     <>
@@ -401,6 +480,7 @@ function App() {
 
         <div className="navlinks">
           <a href="#about">About</a>
+          <a href="#projects">Projects</a>
           <a href="#film">AI Film</a>
           <a href="#motion">Motion</a>
           <a href="#characters">Characters</a>
@@ -552,10 +632,13 @@ function App() {
           </div>
         </section>
 
+        {/* MY PROJECTS */}
+        <MyProjects />
+
         {/* AI FILM — FIRST VIDEO SECTION */}
         <section className="film-section section" id="film">
           <Reveal>
-            <div className="section-kicker">02 / FEATURED AI FILM</div>
+            <div className="section-kicker">03 / FEATURED AI FILM</div>
           </Reveal>
 
           <div className="film-heading">
@@ -589,7 +672,7 @@ function App() {
         {/* MOTION EXPERIMENTS — SECOND VIDEO SECTION */}
         <section className="motion-section section" id="motion">
           <Reveal>
-            <div className="section-kicker">03 / MOTION EXPERIMENTS</div>
+            <div className="section-kicker">04 / MOTION EXPERIMENTS</div>
           </Reveal>
 
           <div className="motion-heading">
@@ -626,7 +709,7 @@ function App() {
         {/* CHARACTERS */}
         <section className="characters section" id="characters">
           <Reveal>
-            <div className="section-kicker">04 / MY LITTLE UNIVERSE</div>
+            <div className="section-kicker">05 / MY LITTLE UNIVERSE</div>
           </Reveal>
 
           <div className="section-head">
@@ -694,7 +777,7 @@ function App() {
         {/* JOURNAL */}
         <section className="journal section" id="journal">
           <Reveal>
-            <div className="section-kicker">05 / THE JOURNAL</div>
+            <div className="section-kicker">06 / THE JOURNAL</div>
           </Reveal>
 
           <div className="section-head">
@@ -768,7 +851,7 @@ function App() {
         {/* CONTACT */}
         <section className="contact section" id="contact">
           <Reveal>
-            <div className="section-kicker">06 / YOUR TURN</div>
+            <div className="section-kicker">08 / YOUR TURN</div>
           </Reveal>
 
           <Reveal delay={0.1}>
