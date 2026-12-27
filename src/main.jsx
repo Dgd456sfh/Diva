@@ -556,7 +556,7 @@ function App() {
             </motion.div>
 
             <div className="orbit orbit-one">
-              CONFIDENT · CURIOUS · CREATIVE
+              CONFIDENT
             </div>
             <div className="orbit orbit-two">MADE OF IDEAS ✳</div>
 
